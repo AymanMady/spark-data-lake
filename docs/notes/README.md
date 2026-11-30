@@ -7,3 +7,4 @@ applying) in this project. Each note is self-contained.
 - [Release checklist](release-checklist.md) — steps before shipping a pipeline change
 - [Development datasets](development-datasets.md) — realistic data for local work without production data
 - [Testing data pipelines](testing-data-pipelines.md) — unit, integration and data tests
+- [Delivery semantics](delivery-semantics.md) — at-most-once, at-least-once and exactly-once
