@@ -10,3 +10,4 @@ applying) in this project. Each note is self-contained.
 - [Delivery semantics](delivery-semantics.md) — at-most-once, at-least-once and exactly-once
 - [Time zones](timezones.md) — storing and converting timestamps correctly
 - [Incremental loading](incremental-loading.md) — high-water marks and their pitfalls
+- [Late-arriving data](late-arriving-data.md) — event time, watermarks and corrections
