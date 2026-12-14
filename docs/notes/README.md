@@ -9,3 +9,4 @@ applying) in this project. Each note is self-contained.
 - [Testing data pipelines](testing-data-pipelines.md) — unit, integration and data tests
 - [Delivery semantics](delivery-semantics.md) — at-most-once, at-least-once and exactly-once
 - [Time zones](timezones.md) — storing and converting timestamps correctly
+- [Incremental loading](incremental-loading.md) — high-water marks and their pitfalls
