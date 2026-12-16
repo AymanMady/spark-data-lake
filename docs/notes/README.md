@@ -15,3 +15,4 @@ applying) in this project. Each note is self-contained.
 - [PostgreSQL indexing](postgres-indexing.md) — when indexes help analytical workloads
 - [Data retention](data-retention.md) — how long each layer keeps data
 - [File formats](file-formats.md) — CSV, JSON, Parquet, Avro and Delta
+- [Table grain](table-grain.md) — declare what one row means before writing any SQL
