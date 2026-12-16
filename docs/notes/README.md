@@ -14,3 +14,4 @@ applying) in this project. Each note is self-contained.
 - [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
 - [PostgreSQL indexing](postgres-indexing.md) — when indexes help analytical workloads
 - [Data retention](data-retention.md) — how long each layer keeps data
+- [File formats](file-formats.md) — CSV, JSON, Parquet, Avro and Delta
