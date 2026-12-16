@@ -13,3 +13,4 @@ applying) in this project. Each note is self-contained.
 - [Late-arriving data](late-arriving-data.md) — event time, watermarks and corrections
 - [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
 - [PostgreSQL indexing](postgres-indexing.md) — when indexes help analytical workloads
+- [Data retention](data-retention.md) — how long each layer keeps data
