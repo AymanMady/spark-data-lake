@@ -11,3 +11,4 @@ applying) in this project. Each note is self-contained.
 - [Time zones](timezones.md) — storing and converting timestamps correctly
 - [Incremental loading](incremental-loading.md) — high-water marks and their pitfalls
 - [Late-arriving data](late-arriving-data.md) — event time, watermarks and corrections
+- [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
