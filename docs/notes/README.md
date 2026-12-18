@@ -21,3 +21,4 @@ applying) in this project. Each note is self-contained.
 - [Slowly changing dimensions (type 2)](scd-type-2.md) — keeping history of dimension attributes
 - [CI for data projects](ci-for-data-projects.md) — what to run on every pull request
 - [Docker troubleshooting](docker-troubleshooting.md) — fixes for common local environment issues
+- [Medallion architecture](medallion-architecture.md) — bronze, silver and gold layers
