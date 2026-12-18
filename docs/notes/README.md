@@ -17,3 +17,4 @@ applying) in this project. Each note is self-contained.
 - [File formats](file-formats.md) — CSV, JSON, Parquet, Avro and Delta
 - [Table grain](table-grain.md) — declare what one row means before writing any SQL
 - [Deduplication](deduplication.md) — removing duplicates deterministically
+- [Retries and backoff](retries-and-backoff.md) — recovering from transient failures
